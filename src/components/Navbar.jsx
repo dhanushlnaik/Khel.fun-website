@@ -7,7 +7,7 @@ import { HiMenuAlt3, HiX } from "react-icons/hi";
 
 import Button from "./Button";
 
-const navItems = ["ZUNNO", "CARD WAR", "zkMINES", "Speed-o-light", "About", "Contact"];
+const navItems = ["About", "Contact"];
 
 const Navbar = () => {
   //State for toggling audio and visual indicator
@@ -102,13 +102,6 @@ const Navbar = () => {
               </span> */}
             </div>
 
-            <Button
-              id="product-button"
-              title="PLAY NOW"
-              rightIcon={<FaGamepad className="animate-pulse" />}
-              containerClass="md:flex hidden items-center justify-center gap-1"
-              variant="gaming"
-            />
           </div>
 
           {/*Navigation links and audio button */}
@@ -157,6 +150,15 @@ const Navbar = () => {
                   </a>
                 );
               })}
+              <a href="https://app.khel.fun" className="cursor-pointer">
+                <Button
+                  id="product-button"
+                  title="PLAY NOW"
+                  rightIcon={<FaGamepad className="animate-pulse" />}
+                  containerClass="md:flex hidden items-center justify-center gap-1 cursor-pointer"
+                  variant="gaming"
+                />
+              </a>
             </div>
 
             {/* Mobile Menu Button */}
@@ -257,13 +259,15 @@ const Navbar = () => {
                 );
               })}
               <div className="pt-2 border-t border-violet-300/20">
-                <Button
-                  id="mobile-play-button"
-                  title="PLAY NOW"
-                  rightIcon={<FaGamepad />}
-                  containerClass="w-full flex items-center justify-center gap-1"
-                  variant="gaming"
-                />
+                <a href="https://app.khel.fun" className="cursor-pointer">
+                  <Button
+                    id="mobile-play-button"
+                    title="PLAY NOW"
+                    rightIcon={<FaGamepad />}
+                    containerClass="w-full flex items-center justify-center gap-1 cursor-pointer"
+                    variant="gaming"
+                  />
+                </a>
               </div>
             </div>
           </div>
